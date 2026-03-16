@@ -1,6 +1,6 @@
 # I Asked GPT-5 to Rebuild My 100K Line App. Its First Move Changed Everything.
 
-[Video Thumbnail](https://www.youtube.com/watch?v=pux0EMMe4J4)
+[![Video Thumbnail](../../resources/thumb__pux0EMMe4J4.jpg)](https://www.youtube.com/watch?v=pux0EMMe4J4)
 
 **Watch the video:** [https://www.youtube.com/watch?v=pux0EMMe4J4](https://www.youtube.com/watch?v=pux0EMMe4J4)
 

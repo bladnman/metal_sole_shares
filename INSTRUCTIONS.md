@@ -101,7 +101,7 @@ When asked to create a new share for a video:
    ```markdown
    # {Exact Video Title}
 
-   [{Video Title or "Video Thumbnail"}](https://www.youtube.com/watch?v={VIDEO_ID})
+   [![Video Thumbnail](../../resources/thumb__{VIDEO_ID}.jpg)](https://www.youtube.com/watch?v={VIDEO_ID})
 
    **Watch the video:** [https://www.youtube.com/watch?v={VIDEO_ID}](https://www.youtube.com/watch?v={VIDEO_ID})
 
@@ -113,6 +113,8 @@ When asked to create a new share for a video:
    ```
 
    Key rules for the project README:
+   - The thumbnail **must be an image link** — note the `!` prefix: `[![alt](image)](url)`. Without the `!` it renders as a text link, not an image.
+   - The image path **must point to the local file** in `../../resources/thumb__{VIDEO_ID}.jpg`, not a YouTube URL.
    - File names in the listing **must be links** to the actual files (relative paths).
    - Keep descriptions concise but meaningful — capture what the file is and why it matters, not just what it contains.
 
